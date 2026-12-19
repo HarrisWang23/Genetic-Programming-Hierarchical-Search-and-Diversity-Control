@@ -2,8 +2,6 @@
 
 How much redundancy remains when a genetic program uses the first principal component of each factor to screen new expressions? This repository compares four search variants on the same panel and checks their selected factors against full cross-sectional correlations.
 
-Independent Python implementation inspired by [Zhang, Li, Jin & Li (2020), AutoAlpha, §§2–3](https://arxiv.org/abs/2002.08245v2). The project focuses on formula mining. An equal-weight factor score and a five-portfolio backtest replace the paper’s downstream learning-to-rank ensemble.
-
 ## Quick start
 
 Use Python 3.10–3.12 in a fresh environment. Run from the repository root.
@@ -86,7 +84,3 @@ The demo uses 280 synthetic business days and 40 assets. The generator deliberat
 - `gp/search.py` manages populations, archives and search budgets.
 - `gp/metrics.py` computes similarity, diagnostics and quintile returns.
 - `main.py` orchestrates train/test isolation and exports.
-
-## Reference
-
-Tianping Zhang, Yuanqi Li, Yifei Jin and Jian Li (2020). *AutoAlpha: an Efficient Hierarchical Evolutionary Algorithm for Mining Alpha Factors in Quantitative Investment*. [arXiv:2002.08245v2](https://arxiv.org/abs/2002.08245v2).
