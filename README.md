@@ -17,8 +17,6 @@ These problems interact. Reusing successful branches can focus the search, but i
 
 ## How the search changes
 
-I implemented the hierarchical search and diversity controls described by [Zhang et al. (2020), AutoAlpha, Sections 2–3](https://arxiv.org/abs/2002.08245v2). The implementation separates the **population** of trees available for breeding from the **archive** of formulas retained for evaluation.
-
 1. **Build complex formulas from simpler ones.** Enumerate one-level trees and score each by its training information coefficient (IC), the average daily correlation between factor values and future returns across stocks. At the next depth, seed one branch with a strong archived expression. Compare this approach with growing branches randomly.
 2. **Control how successful trees spread.** Start each deeper level with more candidates than the population can hold. Keep the strongest valid candidates, then make offspring compete with their own parents. This gives unrelated branches a chance to keep evolving.
 3. **Check whether a new formula adds a distinct signal.** Compare two archive filters. The direct filter measures how similarly two factors score stocks each day. The PCA filter compresses each factor into one time series and compares those series. Compression reduces the size of each comparison, but computing the principal component takes time and may discard information about stock rankings.
@@ -135,7 +133,3 @@ The demo uses 280 synthetic business days and 40 assets. The generator deliberat
 - `gp/search.py` manages populations, archives and search budgets.
 - `gp/metrics.py` computes similarity, diagnostics and quintile returns.
 - `main.py` orchestrates train/test isolation and exports.
-
-## Reference
-
-Tianping Zhang, Yuanqi Li, Yifei Jin and Jian Li (2020). *AutoAlpha: an Efficient Hierarchical Evolutionary Algorithm for Mining Alpha Factors in Quantitative Investment*. [arXiv:2002.08245v2](https://arxiv.org/abs/2002.08245v2).
