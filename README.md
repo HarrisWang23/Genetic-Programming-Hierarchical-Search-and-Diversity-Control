@@ -1,4 +1,4 @@
-# Genetic Programming with Hierarchical Search and Diversity Control
+# Genetic Programming in Alpha Mining with Hierarchical Search and Diversity Control
 
 How much redundancy remains when a genetic program uses the first principal component of each factor to screen new expressions? This repository compares four search variants on the same panel and checks their selected factors against full cross-sectional correlations.
 
