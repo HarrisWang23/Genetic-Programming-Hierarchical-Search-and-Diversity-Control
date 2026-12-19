@@ -4,6 +4,8 @@ Genetic programming (GP) can discover hundreds of formulas that make nearly the 
 
 This project asks two questions. **Can GP find useful formulas more efficiently by reusing promising parts of simpler expressions? And can it keep finding different signals once it has discovered a strong one?**
 
+For more details, please refer to the [paper](./paper.pdf).
+
 ## Why ordinary genetic programming can struggle
 
 A genetic program represents each factor as a tree. The leaves are market variables such as open, close and volume. The branches apply arithmetic or rolling operations. The program scores each tree by how well it predicts future returns, then exchanges or mutates branches to produce new formulas.
